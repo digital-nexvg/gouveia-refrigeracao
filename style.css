@@ -58,8 +58,14 @@ section { padding: 92px max(6.25vw, 32px); }
 .slide-content { position: relative; z-index: 2; display: flex; width: min(780px, 72vw); height: 100%; flex-direction: column; justify-content: center; padding: 0 0 35px max(6.25vw, 32px); }
 .slide-tag, .section-label { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; color: var(--blue); font: 700 .8rem "Barlow Condensed", sans-serif; letter-spacing: .24em; text-transform: uppercase; }
 .slide-tag::before, .section-label::before { width: 30px; height: 2px; flex: none; background: currentColor; content: ""; }
+.slide-authorized-badge { width: fit-content; display: flex; align-items: center; gap: 12px; margin: -4px 0 18px; padding: 10px 16px 10px 11px; border: 1px solid #ffffff55; border-radius: 5px; background: #090d18a8; box-shadow: 0 8px 26px #0004; }
+.authorized-check { width: 30px; height: 30px; display: grid; flex: none; place-items: center; border-radius: 50%; background: var(--blue); color: var(--dark); font-size: 1.05rem; font-weight: 800; }
+.authorized-brand { color: var(--white); font: 800 1.5rem/1 "Barlow Condensed", sans-serif; letter-spacing: -.025em; }
+.authorized-divider { width: 1px; height: 28px; background: #ffffff55; }
+.authorized-caption { color: var(--blue); font: 700 .69rem/1.1 "Barlow Condensed", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .slide-title { margin: 0 0 20px; color: var(--white); font: 900 clamp(3.2rem, 6vw, 5.7rem)/.98 "Barlow Condensed", sans-serif; letter-spacing: -.02em; }
 .slide-title em, .section-title em { color: var(--blue); font-style: normal; }
+.slide-title-logo { width: auto; max-width: 100%; height: clamp(3rem, 7vw, 5rem); display: block; margin-top: 8px; filter: brightness(0) invert(1); }
 .slide-desc { max-width: 520px; margin: 0 0 32px; color: #d3dae5; font-size: 1.05rem; line-height: 1.75; }
 .slide-btns { display: flex; flex-wrap: wrap; gap: 14px; }
 .btn-primary, .btn-outline { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 12px; padding: 12px 24px; border: 1px solid transparent; border-radius: 4px; font: 800 .98rem "Barlow Condensed", sans-serif; letter-spacing: .08em; text-transform: uppercase; transition: transform .2s, background .2s, border-color .2s, color .2s; }
@@ -192,6 +198,9 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
   .slide-overlay { background: linear-gradient(90deg, #090d18ed, #090d18a8); }
   .slide-stripe { display: none; }
   .slide-tag { font-size: .68rem; letter-spacing: .16em; }
+  .slide-authorized-badge { margin-bottom: 16px; }
+  .authorized-brand { font-size: 1.35rem; }
+  .slide-title-logo { height: clamp(2.8rem, 11vw, 3.2rem); }
   .slide-desc { font-size: .94rem; }
   .slide-btns { align-items: flex-start; flex-direction: column; }
   .btn-primary, .btn-outline { min-height: 44px; padding: 11px 18px; font-size: .88rem; }
